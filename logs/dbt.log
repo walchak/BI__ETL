@@ -1,0 +1,410 @@
+[0m15:10:06.442425 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002277D1136D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002277D0FD850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002277D0FC3D0>]}
+
+
+============================== 15:10:06.453615 | 46c8c5ef-12bc-4b90-b1c0-79aae55ccd7a ==============================
+[0m15:10:06.453615 [info ] [MainThread]: Running with dbt=1.7.20
+[0m15:10:06.454614 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'profiles_dir': 'C:\\Users\\walid\\.dbt', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt init', 'static_parser': 'True', 'log_format': 'default', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m15:10:06.455710 [warn ] [MainThread]: [[33mWARNING[0m]: This version of dbt is deprecated and no longer receives regular patches, including for known bugs. Please upgrade to a newer supported version of dbt for new projects: https://docs.getdbt.com/docs/dbt-versions?utm_source=dbt-cli
+[0m15:10:06.456615 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecated_version_invocation', 'label': '46c8c5ef-12bc-4b90-b1c0-79aae55ccd7a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002277D0FD550>]}
+[0m15:10:31.375634 [debug] [MainThread]: Starter project path: C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Lib\site-packages\dbt\include\starter_project
+[0m15:10:31.549612 [info ] [MainThread]: 
+Your new dbt project "Formation_DBT" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:10:31.550691 [info ] [MainThread]: Setting up your profile.
+[0m15:10:41.737793 [info ] [MainThread]: Profile Formation_DBT written to C:\Users\walid\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m15:10:41.740704 [debug] [MainThread]: Command `dbt init` succeeded at 15:10:41.739701 after 35.40 seconds
+[0m15:10:41.741703 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022776836ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002277683E390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002277683E050>]}
+[0m15:10:41.742792 [debug] [MainThread]: Flushing usage events
+[0m15:10:59.452710 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E536BD290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E52AF0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E536BC290>]}
+
+
+============================== 15:10:59.458739 | bad13bb2-3c41-4442-9185-a79e12478806 ==============================
+[0m15:10:59.458739 [info ] [MainThread]: Running with dbt=1.7.20
+[0m15:10:59.459730 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'debug': 'False', 'log_path': 'logs', 'profiles_dir': 'C:\\Users\\walid\\.dbt', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt init', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m15:10:59.460718 [warn ] [MainThread]: [[33mWARNING[0m]: This version of dbt is deprecated and no longer receives regular patches, including for known bugs. Please upgrade to a newer supported version of dbt for new projects: https://docs.getdbt.com/docs/dbt-versions?utm_source=dbt-cli
+[0m15:10:59.461715 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecated_version_invocation', 'label': 'bad13bb2-3c41-4442-9185-a79e12478806', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E5241A210>]}
+[0m15:11:16.241115 [info ] [MainThread]: A project called formation_dbt already exists here.
+[0m15:11:16.243115 [debug] [MainThread]: Command `dbt init` succeeded at 15:11:16.243115 after 16.92 seconds
+[0m15:11:16.244114 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E4CDDE050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E4CD56250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E4CD56E10>]}
+[0m15:11:16.245114 [debug] [MainThread]: Flushing usage events
+[0m15:11:38.788909 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F576AF490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F576A7C10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F571A0190>]}
+
+
+============================== 15:11:38.794911 | df253e8f-0177-44c4-8099-bd92c0da6d8d ==============================
+[0m15:11:38.794911 [info ] [MainThread]: Running with dbt=1.7.20
+[0m15:11:38.795912 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'version_check': 'True', 'log_path': 'logs', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\walid\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'introspect': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'invocation_command': 'dbt init', 'send_anonymous_usage_stats': 'True'}
+[0m15:11:38.795912 [warn ] [MainThread]: [[33mWARNING[0m]: This version of dbt is deprecated and no longer receives regular patches, including for known bugs. Please upgrade to a newer supported version of dbt for new projects: https://docs.getdbt.com/docs/dbt-versions?utm_source=dbt-cli
+[0m15:11:38.796940 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecated_version_invocation', 'label': 'df253e8f-0177-44c4-8099-bd92c0da6d8d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F57692010>]}
+[0m15:11:47.666747 [debug] [MainThread]: Starter project path: C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Lib\site-packages\dbt\include\starter_project
+[0m15:11:47.727763 [info ] [MainThread]: 
+Your new dbt project "TP_BI_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:11:47.728740 [info ] [MainThread]: Setting up your profile.
+[0m15:11:51.690424 [info ] [MainThread]: Profile TP_BI_dbt written to C:\Users\walid\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m15:11:51.692330 [debug] [MainThread]: Command `dbt init` succeeded at 15:11:51.692330 after 13.00 seconds
+[0m15:11:51.693330 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F50D96210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F571A0190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022F5730A410>]}
+[0m15:11:51.694398 [debug] [MainThread]: Flushing usage events
+[0m15:12:12.152526 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002029368CC50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002029239A350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000202932AA410>]}
+
+
+============================== 15:12:12.160535 | 49cb9ebe-e043-471d-b374-bb0829e227c7 ==============================
+[0m15:12:12.160535 [info ] [MainThread]: Running with dbt=1.7.20
+[0m15:12:12.161531 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\walid\\.dbt', 'fail_fast': 'False', 'debug': 'False', 'log_path': 'logs', 'warn_error': 'None', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt debug', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m15:12:12.161531 [info ] [MainThread]: This version of dbt is deprecated and no longer receives regular patches, including for known bugs. We recommend upgrading to a newer supported version of dbt: https://docs.getdbt.com/docs/dbt-versions
+[0m15:12:12.162534 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecated_version_invocation', 'label': '49cb9ebe-e043-471d-b374-bb0829e227c7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020293137DD0>]}
+[0m15:12:12.163537 [info ] [MainThread]: dbt version: 1.7.20
+[0m15:12:12.164527 [info ] [MainThread]: python version: 3.11.9
+[0m15:12:12.165487 [info ] [MainThread]: python path: C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Scripts\python.exe
+[0m15:12:12.166483 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m15:12:12.274535 [info ] [MainThread]: Using profiles dir at C:\Users\walid\.dbt
+[0m15:12:12.275488 [info ] [MainThread]: Using profiles.yml file at C:\Users\walid\.dbt\profiles.yml
+[0m15:12:12.276446 [info ] [MainThread]: Using dbt_project.yml file at C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml
+[0m15:12:12.276446 [info ] [MainThread]: Configuration:
+[0m15:12:12.277817 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m15:12:12.277817 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m15:12:12.278830 [info ] [MainThread]: Required dependencies:
+[0m15:12:12.279830 [debug] [MainThread]: Executing "git --help"
+[0m15:12:12.284832 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m15:12:12.286228 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m15:12:12.287250 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m15:12:12.287250 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "TP_BI_dbt", target "dev" invalid: ['schema'] is not valid under any of the given schemas
+
+
+[0m15:12:12.288289 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml> not found
+
+[0m15:12:12.289245 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m15:12:12.290240 [debug] [MainThread]: Command `dbt debug` failed at 15:12:12.290240 after 0.27 seconds
+[0m15:12:12.291246 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000202936A49D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002028CCF6E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002028CCF6250>]}
+[0m15:12:12.291246 [debug] [MainThread]: Flushing usage events
+[0m15:22:40.750804 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019FBC92F810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019FBC54A910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019FBC54A7D0>]}
+
+
+============================== 15:22:40.756804 | c7047a18-878e-4f45-a74c-3b39ec3ac04c ==============================
+[0m15:22:40.756804 [info ] [MainThread]: Running with dbt=1.7.20
+[0m15:22:40.757803 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\walid\\.dbt', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt debug', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m15:22:40.758805 [info ] [MainThread]: This version of dbt is deprecated and no longer receives regular patches, including for known bugs. We recommend upgrading to a newer supported version of dbt: https://docs.getdbt.com/docs/dbt-versions
+[0m15:22:40.759806 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecated_version_invocation', 'label': 'c7047a18-878e-4f45-a74c-3b39ec3ac04c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019FBC92F150>]}
+[0m15:22:40.760804 [info ] [MainThread]: dbt version: 1.7.20
+[0m15:22:40.761803 [info ] [MainThread]: python version: 3.11.9
+[0m15:22:40.762803 [info ] [MainThread]: python path: C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Scripts\python.exe
+[0m15:22:40.763803 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m15:22:40.904332 [info ] [MainThread]: Using profiles dir at C:\Users\walid\.dbt
+[0m15:22:40.904978 [info ] [MainThread]: Using profiles.yml file at C:\Users\walid\.dbt\profiles.yml
+[0m15:22:40.905998 [info ] [MainThread]: Using dbt_project.yml file at C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml
+[0m15:22:40.906996 [info ] [MainThread]: Configuration:
+[0m15:22:40.906996 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m15:22:40.907998 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m15:22:40.908995 [info ] [MainThread]: Required dependencies:
+[0m15:22:40.909996 [debug] [MainThread]: Executing "git --help"
+[0m15:22:40.913994 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m15:22:40.913994 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m15:22:40.914994 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m15:22:40.916996 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "TP_BI_dbt", target "dev" invalid: ['schema'] is not valid under any of the given schemas
+
+
+[0m15:22:40.916996 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml> not found
+
+[0m15:22:40.917996 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m15:22:40.918998 [debug] [MainThread]: Command `dbt debug` failed at 15:22:40.918998 after 0.30 seconds
+[0m15:22:40.919998 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019FBB560D50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019FB60AE390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019FB60AE2D0>]}
+[0m15:22:40.919998 [debug] [MainThread]: Flushing usage events
+[0m15:25:13.041826 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EBCDA9CBD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EBCDAB4810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EBCDAB40D0>]}
+
+
+============================== 15:25:13.046862 | f4a6c753-4904-4a8c-aac0-eaabe790c196 ==============================
+[0m15:25:13.046862 [info ] [MainThread]: Running with dbt=1.7.20
+[0m15:25:13.047879 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\walid\\.dbt', 'version_check': 'True', 'debug': 'False', 'log_path': 'logs', 'warn_error': 'None', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'introspect': 'True', 'static_parser': 'True', 'invocation_command': 'dbt debug', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m15:25:13.048797 [info ] [MainThread]: This version of dbt is deprecated and no longer receives regular patches, including for known bugs. We recommend upgrading to a newer supported version of dbt: https://docs.getdbt.com/docs/dbt-versions
+[0m15:25:13.048797 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecated_version_invocation', 'label': 'f4a6c753-4904-4a8c-aac0-eaabe790c196', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EBCDA938D0>]}
+[0m15:25:13.049823 [info ] [MainThread]: dbt version: 1.7.20
+[0m15:25:13.049823 [info ] [MainThread]: python version: 3.11.9
+[0m15:25:13.051319 [info ] [MainThread]: python path: C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Scripts\python.exe
+[0m15:25:13.051319 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m15:25:13.148445 [info ] [MainThread]: Using profiles dir at C:\Users\walid\.dbt
+[0m15:25:13.149347 [info ] [MainThread]: Using profiles.yml file at C:\Users\walid\.dbt\profiles.yml
+[0m15:25:13.150346 [info ] [MainThread]: Using dbt_project.yml file at C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml
+[0m15:25:13.150346 [info ] [MainThread]: Configuration:
+[0m15:25:13.151346 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m15:25:13.151346 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m15:25:13.151346 [info ] [MainThread]: Required dependencies:
+[0m15:25:13.152346 [debug] [MainThread]: Executing "git --help"
+[0m15:25:13.156362 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m15:25:13.157347 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m15:25:13.159349 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m15:25:13.160346 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "TP_BI_dbt", target "dev" invalid: ['schema'] is not valid under any of the given schemas
+
+
+[0m15:25:13.161346 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml> not found
+
+[0m15:25:13.162348 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m15:25:13.163347 [debug] [MainThread]: Command `dbt debug` failed at 15:25:13.163347 after 0.20 seconds
+[0m15:25:13.163347 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EBC7156210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EBC71561D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EBCC8F0A50>]}
+[0m15:25:13.164447 [debug] [MainThread]: Flushing usage events
+[0m15:25:34.317777 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DDAA2A0E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DDAB37E310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DDAA05A050>]}
+
+
+============================== 15:25:34.327047 | f8a138fc-6275-4cbb-b021-b447fb8bfec2 ==============================
+[0m15:25:34.327047 [info ] [MainThread]: Running with dbt=1.7.20
+[0m15:25:34.330050 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'debug': 'False', 'log_path': 'logs', 'version_check': 'True', 'profiles_dir': 'C:\\Users\\walid\\.dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'introspect': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True'}
+[0m15:25:34.330050 [info ] [MainThread]: This version of dbt is deprecated and no longer receives regular patches, including for known bugs. We recommend upgrading to a newer supported version of dbt: https://docs.getdbt.com/docs/dbt-versions
+[0m15:25:34.331043 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecated_version_invocation', 'label': 'f8a138fc-6275-4cbb-b021-b447fb8bfec2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DDAB48EED0>]}
+[0m15:25:34.332038 [info ] [MainThread]: dbt version: 1.7.20
+[0m15:25:34.333039 [info ] [MainThread]: python version: 3.11.9
+[0m15:25:34.333039 [info ] [MainThread]: python path: C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Scripts\python.exe
+[0m15:25:34.334040 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m15:25:34.463145 [info ] [MainThread]: Using profiles dir at C:\Users\walid\.dbt
+[0m15:25:34.464143 [info ] [MainThread]: Using profiles.yml file at C:\Users\walid\.dbt\profiles.yml
+[0m15:25:34.465174 [info ] [MainThread]: Using dbt_project.yml file at C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml
+[0m15:25:34.466141 [info ] [MainThread]: Configuration:
+[0m15:25:34.466141 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m15:25:34.467140 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m15:25:34.468174 [info ] [MainThread]: Required dependencies:
+[0m15:25:34.470143 [debug] [MainThread]: Executing "git --help"
+[0m15:25:34.475141 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m15:25:34.477143 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m15:25:34.478140 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m15:25:34.479143 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "TP_BI_dbt", target "dev" invalid: ['schema'] is not valid under any of the given schemas
+
+
+[0m15:25:34.479143 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml> not found
+
+[0m15:25:34.480140 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m15:25:34.481145 [debug] [MainThread]: Command `dbt debug` failed at 15:25:34.481145 after 0.26 seconds
+[0m15:25:34.482146 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DDA4B8E050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DDA8026B10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DDAB39A250>]}
+[0m15:25:34.483142 [debug] [MainThread]: Flushing usage events
+[0m15:27:56.332138 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F2E26AF710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F2E26AE890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F2E2652B10>]}
+
+
+============================== 15:27:56.340311 | 440cbc2e-fc4e-4e56-82ce-73c52d076599 ==============================
+[0m15:27:56.340311 [info ] [MainThread]: Running with dbt=1.7.20
+[0m15:27:56.341315 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\walid\\.dbt', 'version_check': 'True', 'fail_fast': 'False', 'log_path': 'logs', 'warn_error': 'None', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'static_parser': 'True', 'invocation_command': 'dbt debug', 'introspect': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m15:27:56.342265 [info ] [MainThread]: This version of dbt is deprecated and no longer receives regular patches, including for known bugs. We recommend upgrading to a newer supported version of dbt: https://docs.getdbt.com/docs/dbt-versions
+[0m15:27:56.343257 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecated_version_invocation', 'label': '440cbc2e-fc4e-4e56-82ce-73c52d076599', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F2E2653DD0>]}
+[0m15:27:56.344359 [info ] [MainThread]: dbt version: 1.7.20
+[0m15:27:56.344359 [info ] [MainThread]: python version: 3.11.9
+[0m15:27:56.345329 [info ] [MainThread]: python path: C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Scripts\python.exe
+[0m15:27:56.346325 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m15:27:56.456678 [info ] [MainThread]: Using profiles dir at C:\Users\walid\.dbt
+[0m15:27:56.457682 [info ] [MainThread]: Using profiles.yml file at C:\Users\walid\.dbt\profiles.yml
+[0m15:27:56.458646 [info ] [MainThread]: Using dbt_project.yml file at C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml
+[0m15:27:56.460696 [info ] [MainThread]: adapter type: mysql
+[0m15:27:56.461626 [info ] [MainThread]: adapter version: 1.7.0
+[0m15:27:56.461626 [info ] [MainThread]: Configuration:
+[0m15:27:56.462650 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:27:56.463592 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m15:27:56.463592 [info ] [MainThread]: Required dependencies:
+[0m15:27:56.464631 [debug] [MainThread]: Executing "git --help"
+[0m15:27:56.468679 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m15:27:56.469611 [info ] [MainThread]: Connection:
+[0m15:27:56.470639 [info ] [MainThread]:   server: localhost
+[0m15:27:56.471638 [info ] [MainThread]:   unix_socket: None
+[0m15:27:56.472654 [info ] [MainThread]:   port: 3306
+[0m15:27:56.473658 [info ] [MainThread]:   database: None
+[0m15:27:56.474640 [info ] [MainThread]:   schema: bronze
+[0m15:27:56.475618 [info ] [MainThread]:   user: root
+[0m15:27:56.476621 [info ] [MainThread]: Registered adapter: mysql=1.7.0
+[0m15:27:56.479205 [debug] [MainThread]: Acquiring new mysql connection 'debug'
+[0m15:27:56.479205 [debug] [MainThread]: Using mysql connection "debug"
+[0m15:27:56.480214 [debug] [MainThread]: On debug: select 1 as id
+[0m15:27:56.480214 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:27:56.517634 [debug] [MainThread]: SQL status: SUCCESS 1 in 0.0 seconds
+[0m15:27:56.518631 [debug] [MainThread]: On debug: Close
+[0m15:27:56.519632 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m15:27:56.521631 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m15:27:56.521631 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml> not found
+
+[0m15:27:56.522502 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m15:27:56.523522 [debug] [MainThread]: Command `dbt debug` failed at 15:27:56.523522 after 0.29 seconds
+[0m15:27:56.523522 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m15:27:56.524520 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F2E1AA60D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F2DBD06210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F2DBD06E10>]}
+[0m15:27:56.525518 [debug] [MainThread]: Flushing usage events
+[0m16:21:57.575892 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000253844C13D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000253857AA550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025385843510>]}
+
+
+============================== 16:21:57.583689 | 1c53f3a3-ffce-4ca7-8ecb-4e8b8019c8a9 ==============================
+[0m16:21:57.583689 [info ] [MainThread]: Running with dbt=1.7.20
+[0m16:21:57.584956 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'debug': 'False', 'log_path': 'logs', 'profiles_dir': 'C:\\Users\\walid\\.dbt', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'invocation_command': 'dbt debug', 'log_format': 'default', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m16:21:57.586956 [info ] [MainThread]: This version of dbt is deprecated and no longer receives regular patches, including for known bugs. We recommend upgrading to a newer supported version of dbt: https://docs.getdbt.com/docs/dbt-versions
+[0m16:21:57.587950 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecated_version_invocation', 'label': '1c53f3a3-ffce-4ca7-8ecb-4e8b8019c8a9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025384C86650>]}
+[0m16:21:57.589972 [info ] [MainThread]: dbt version: 1.7.20
+[0m16:21:57.590956 [info ] [MainThread]: python version: 3.11.9
+[0m16:21:57.591953 [info ] [MainThread]: python path: C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Scripts\python.exe
+[0m16:21:57.592955 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m16:21:57.706139 [info ] [MainThread]: Using profiles dir at C:\Users\walid\.dbt
+[0m16:21:57.707136 [info ] [MainThread]: Using profiles.yml file at C:\Users\walid\.dbt\profiles.yml
+[0m16:21:57.708160 [info ] [MainThread]: Using dbt_project.yml file at C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml
+[0m16:21:57.710135 [info ] [MainThread]: adapter type: mysql
+[0m16:21:57.711137 [info ] [MainThread]: adapter version: 1.7.0
+[0m16:21:57.712134 [info ] [MainThread]: Configuration:
+[0m16:21:57.716135 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m16:21:57.717134 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m16:21:57.718134 [info ] [MainThread]: Required dependencies:
+[0m16:21:57.719172 [debug] [MainThread]: Executing "git --help"
+[0m16:21:57.803969 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:21:57.803969 [debug] [MainThread]: STDERR: "b''"
+[0m16:21:57.804976 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:21:57.805973 [info ] [MainThread]: Connection:
+[0m16:21:57.806971 [info ] [MainThread]:   server: localhost
+[0m16:21:57.807967 [info ] [MainThread]:   unix_socket: None
+[0m16:21:57.808973 [info ] [MainThread]:   port: 3306
+[0m16:21:57.809972 [info ] [MainThread]:   database: None
+[0m16:21:57.810974 [info ] [MainThread]:   schema: bronze
+[0m16:21:57.810974 [info ] [MainThread]:   user: root
+[0m16:21:57.813968 [info ] [MainThread]: Registered adapter: mysql=1.7.0
+[0m16:21:57.815967 [debug] [MainThread]: Acquiring new mysql connection 'debug'
+[0m16:21:57.816970 [debug] [MainThread]: Using mysql connection "debug"
+[0m16:21:57.816970 [debug] [MainThread]: On debug: select 1 as id
+[0m16:21:57.817968 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:21:57.857556 [debug] [MainThread]: SQL status: SUCCESS 1 in 0.0 seconds
+[0m16:21:57.859554 [debug] [MainThread]: On debug: Close
+[0m16:21:57.860554 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m16:21:57.861552 [info ] [MainThread]: [31m1 check failed:[0m
+[0m16:21:57.864558 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml> not found
+
+[0m16:21:57.866553 [debug] [MainThread]: Command `dbt debug` failed at 16:21:57.866553 after 0.42 seconds
+[0m16:21:57.867565 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m16:21:57.867565 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000253858A6390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025385A83950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000253FEF36310>]}
+[0m16:21:57.868574 [debug] [MainThread]: Flushing usage events
+[0m13:29:29.282547 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021AA5810C90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021AA5770ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021AA5464C10>]}
+
+
+============================== 13:29:29.298564 | 19816831-9973-4f83-af5d-38514228da68 ==============================
+[0m13:29:29.298564 [info ] [MainThread]: Running with dbt=1.7.20
+[0m13:29:29.301566 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\walid\\.dbt', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'version_check': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'invocation_command': 'dbt init', 'introspect': 'True', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m13:29:29.302559 [warn ] [MainThread]: [[33mWARNING[0m]: This version of dbt is deprecated and no longer receives regular patches, including for known bugs. Please upgrade to a newer supported version of dbt for new projects: https://docs.getdbt.com/docs/dbt-versions?utm_source=dbt-cli
+[0m13:29:29.304566 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecated_version_invocation', 'label': '19816831-9973-4f83-af5d-38514228da68', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021AA5818950>]}
+[0m13:30:02.156760 [error] [MainThread]: Encountered an error:
+
+[0m13:30:02.232513 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Lib\site-packages\dbt\cli\requires.py", line 96, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Lib\site-packages\dbt\cli\requires.py", line 81, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Lib\site-packages\dbt\cli\main.py", line 516, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Lib\site-packages\dbt\task\init.py", line 325, in run
+    project_name = self.get_valid_project_name()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Lib\site-packages\dbt\task\init.py", line 277, in get_valid_project_name
+    name = click.prompt("Enter a name for your project (letters, digits, underscore)")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Lib\site-packages\click\termui.py", line 262, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Lib\site-packages\click\termui.py", line 245, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m13:30:02.233502 [debug] [MainThread]: Command `dbt init` failed at 13:30:02.233502 after 33.14 seconds
+[0m13:30:02.234463 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021AA5818650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021AA5819FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021AA5818810>]}
+[0m13:30:02.235489 [debug] [MainThread]: Flushing usage events
+[0m13:30:09.682125 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1442879D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1442944D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F144296F10>]}
+
+
+============================== 13:30:09.688145 | 6125df53-3485-457e-ad19-2514c54c2449 ==============================
+[0m13:30:09.688145 [info ] [MainThread]: Running with dbt=1.7.20
+[0m13:30:09.690085 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\walid\\.dbt', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'version_check': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'invocation_command': 'dbt debug', 'log_format': 'default', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m13:30:09.690085 [info ] [MainThread]: This version of dbt is deprecated and no longer receives regular patches, including for known bugs. We recommend upgrading to a newer supported version of dbt: https://docs.getdbt.com/docs/dbt-versions
+[0m13:30:09.691091 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecated_version_invocation', 'label': '6125df53-3485-457e-ad19-2514c54c2449', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F1442DB4D0>]}
+[0m13:30:09.692085 [info ] [MainThread]: dbt version: 1.7.20
+[0m13:30:09.693123 [info ] [MainThread]: python version: 3.11.9
+[0m13:30:09.694147 [info ] [MainThread]: python path: C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_venv\Scripts\python.exe
+[0m13:30:09.694147 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m13:30:09.868659 [info ] [MainThread]: Using profiles dir at C:\Users\walid\.dbt
+[0m13:30:09.869611 [info ] [MainThread]: Using profiles.yml file at C:\Users\walid\.dbt\profiles.yml
+[0m13:30:09.870605 [info ] [MainThread]: Using dbt_project.yml file at C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml
+[0m13:30:09.872679 [info ] [MainThread]: adapter type: mysql
+[0m13:30:09.873606 [info ] [MainThread]: adapter version: 1.7.0
+[0m13:30:09.873606 [info ] [MainThread]: Configuration:
+[0m13:30:09.875578 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:30:09.876608 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:30:09.876608 [info ] [MainThread]: Required dependencies:
+[0m13:30:09.877672 [debug] [MainThread]: Executing "git --help"
+[0m13:30:09.946213 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:30:09.947188 [debug] [MainThread]: STDERR: "b''"
+[0m13:30:09.947188 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:30:09.948217 [info ] [MainThread]: Connection:
+[0m13:30:09.949213 [info ] [MainThread]:   server: localhost
+[0m13:30:09.950235 [info ] [MainThread]:   unix_socket: None
+[0m13:30:09.950235 [info ] [MainThread]:   port: 3306
+[0m13:30:09.951293 [info ] [MainThread]:   database: None
+[0m13:30:09.952226 [info ] [MainThread]:   schema: bronze
+[0m13:30:09.952226 [info ] [MainThread]:   user: root
+[0m13:30:09.953224 [info ] [MainThread]: Registered adapter: mysql=1.7.0
+[0m13:30:09.954223 [debug] [MainThread]: Acquiring new mysql connection 'debug'
+[0m13:30:09.955230 [debug] [MainThread]: Using mysql connection "debug"
+[0m13:30:09.955230 [debug] [MainThread]: On debug: select 1 as id
+[0m13:30:09.956598 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:30:10.059196 [debug] [MainThread]: SQL status: SUCCESS 1 in 0.0 seconds
+[0m13:30:10.062199 [debug] [MainThread]: On debug: Close
+[0m13:30:10.065197 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:30:10.067198 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:30:10.068196 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml> not found
+
+[0m13:30:10.070205 [debug] [MainThread]: Command `dbt debug` failed at 13:30:10.069201 after 0.48 seconds
+[0m13:30:10.071201 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m13:30:10.072199 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F143D82510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F13D9EE890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F13D9EEBD0>]}
+[0m13:30:10.073195 [debug] [MainThread]: Flushing usage events

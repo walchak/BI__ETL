@@ -1,0 +1,14 @@
+
+    
+    
+    
+    create table `bronze`.`salestarget` (`StoreID` integer,`SalesTarget` integer)
+  ;
+    -- dbt seed --
+    
+          insert into `bronze`.`salestarget` (`StoreID`, `SalesTarget`) values
+          (%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s)
+      
+
+;
+  
