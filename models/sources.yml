@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: training          # the name you use in source('training', ...)
+    schema: training        # the real MySQL database name
+    tables:
+      - name: sales_us      # the real table names, exactly as in SHOW TABLES
+      - name: sales_uk
+      - name: sales_in
