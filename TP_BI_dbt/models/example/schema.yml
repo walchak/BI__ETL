@@ -19,3 +19,13 @@ models:
         tests:
           - unique
           - not_null
+
+
+# sources:
+#   -name: training
+#   database: training
+#   schema: training
+#   tables:
+#     -name: sales_us
+#     -name: sales_uk
+#     -name: sales_india

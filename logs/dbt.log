@@ -408,3 +408,19 @@ click.exceptions.Abort
 [0m13:30:10.071201 [debug] [MainThread]: Connection 'debug' was properly closed.
 [0m13:30:10.072199 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F143D82510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F13D9EE890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F13D9EEBD0>]}
 [0m13:30:10.073195 [debug] [MainThread]: Flushing usage events
+[0m13:47:54.740663 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFE6B0FB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFE6B0FF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFE6B0E3D0>]}
+
+
+============================== 13:47:54.747663 | df6765f9-7e09-4b72-898c-fb711e693641 ==============================
+[0m13:47:54.747663 [info ] [MainThread]: Running with dbt=1.7.20
+[0m13:47:54.748663 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\walid\\.dbt', 'fail_fast': 'False', 'debug': 'False', 'log_path': 'logs', 'version_check': 'True', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'log_format': 'default', 'introspect': 'True', 'target_path': 'None', 'invocation_command': 'dbt run', 'send_anonymous_usage_stats': 'True'}
+[0m13:47:54.749665 [info ] [MainThread]: This version of dbt is deprecated and no longer receives regular patches, including for known bugs. We recommend upgrading to a newer supported version of dbt: https://docs.getdbt.com/docs/dbt-versions
+[0m13:47:54.750664 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecated_version_invocation', 'label': 'df6765f9-7e09-4b72-898c-fb711e693641', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFE6B1DA50>]}
+[0m13:47:54.750664 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\ISIMAF3\F3Total\Walid\TP\BI_ETL\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:47:54.752665 [debug] [MainThread]: Command `dbt run` failed at 13:47:54.751665 after 0.11 seconds
+[0m13:47:54.752665 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFE6B1DA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFE65A2890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFE65A2A90>]}
+[0m13:47:54.753663 [debug] [MainThread]: Flushing usage events

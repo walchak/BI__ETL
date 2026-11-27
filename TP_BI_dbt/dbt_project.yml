@@ -34,3 +34,18 @@ models:
     # Config indicated by + and applies to all files under models/example/
     example:
       +materialized: view
+    bronze:
+      +schema: bronze
+    silver:
+      +schema: silver
+    gold:
+      +schema: gold
+      +materialized: table
+    training:
+      +schema: training
+      +materialized: table
+
+vars:
+    eur_rate_us: 0.08906 # US
+    eur_rate_uk: 0.08906 # UK
+    eur_rate_in: 0.08906 # US

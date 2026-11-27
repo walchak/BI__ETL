@@ -1,9 +1,7 @@
 
     
     
-    
-    create table `bronze`.`salestarget` (`StoreID` integer,`SalesTarget` integer)
-  ;
+    truncate table `bronze`.`salestarget`;
     -- dbt seed --
     
           insert into `bronze`.`salestarget` (`StoreID`, `SalesTarget`) values
